@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Física</title>
+    <link rel="stylesheet" href="css/física.css" />
+    <script src="js/física.js" defer></script>
+  </head>
+  <body>
+    <h1>Física</h1>
+    <div>
+      <h2>Velocidade Média</h2>
+      <label for="vm_d">Deslocamento (m):</label>
+      <input type="number" name="vm_d" id="vm_d" placeholder="0" />
+      <br />
+      <label for="vm_t">Intervalo de Tempo (s):</label>
+      <input type="number" name="vm_t" id="vm_t" placeholder="0" />
+      <br />
+      <p id="vm_res">Resultado: 0 m/s</p>
+      <button onclick="calcular('vm_d', 'vm_t', 'vm_res')">Calcular</button>
+    </div>
+    <div>
+      <h2>Força Resultante</h2>
+      <label for="fr_m">Massa (kg):</label>
+      <input type="number" name="fr_m" id="fr_m" placeholder="0" />
+      <br />
+      <label for="fr_a">Aceleração (m/s²):</label>
+      <input type="number" name="fr_a" id="fr_a" placeholder="0" />
+      <br />
+      <p id="fr_res">Resultado: 0 N</p>
+      <button onclick="calcular('fr_m', 'fr_a', 'fr_res')">Calcular</button>
+    </div>
+    <div>
+      <h2>Energia Cinética</h2>
+      <label for="ec_m">Massa (kg):</label>
+      <input type="number" name="ec_m" id="ec_m" placeholder="0" />
+      <br />
+      <label for="ec_v">Velocidade (m/s):</label>
+      <input type="number" name="ec_v" id="ec_v" placeholder="0" />
+      <br />
+      <p id="ec_res">Resultado: 0 J</p>
+      <button onclick="calcular('ec_m', 'ec_v', 'ec_res')">Calcular</button>
+    </div>
+    <div>
+      <h2>Potência Mecânica</h2>
+      <label for="pm_e">Energia (J):</label>
+      <input type="number" name="pm_e" id="pm_e" placeholder="0" />
+      <br />
+      <label for="pm_t">Tempo (m):</label>
+      <input type="number" name="pm_t" id="pm_t" placeholder="0" />
+      <br />
+      <p id="pm_res">Resultado: 0 W</p>
+      <button onclick="calcular('pm_e', 'pm_t', 'pm_res')">Calcular</button>
+    </div>
+    <div>
+      <h2>Pressão</h2>
+      <label for="p_f">Força (N):</label>
+      <input type="number" name="p_f" id="p_f" placeholder="0" />
+      <br />
+      <label for="p_a">Área (m²):</label>
+      <input type="number" name="p_a" id="p_a" placeholder="0" />
+      <br />
+      <p id="p_res">Resultado: 0 Pa</p>
+      <button onclick="calcular('p_f', 'p_a', 'p_res')">Calcular</button>
+    </div>
+  </body>
+</html>

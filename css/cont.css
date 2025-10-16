@@ -1,0 +1,39 @@
+.contato a {
+    display: inline-block;
+    margin: 10px 15px 0 0;
+    background-color: #4a90e2;
+    color: white;
+    padding: 12px 20px;
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: 600;
+    transition: background-color 0.3s ease;
+  }
+  
+  .contato a:hover {
+    background-color: #357abd;
+  }
+  
+  
+  @media (max-width: 700px) {
+    nav.menu {
+      flex-direction: column;
+      align-items: flex-start;
+    }
+  
+    nav.menu a {
+      margin-top: 8px;
+    }
+  
+    .trabalhos img, .trabalhos button {
+      display: block;
+      width: 100%;
+      margin: 10px 0;
+    }
+  }
+  h2{
+    color:#4a90e2;
+  }
+    p{
+        color:#4a90e2
+    }

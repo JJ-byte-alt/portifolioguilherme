@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Web Page</title>
+    <link rel="stylesheet" href="css/ped.css">
+   
+</head>
+<body>
+  <form class="formulario">
+    <h1>Pedágio </h1>
+    <label for="Placa do veiculo">Placa do veiculo:</label><br><br>
+    <input type="text" id="placa" name="placa"><br><br>
+    <label for="Hora A">Hora que passou pelo pedágio A (Início do trecho):</label><br><br>
+    <input type="time" id="horaA" name="horaA"><br><br>
+    <label for="Hora B">Hora que passou pelo pedágio B (Final do trecho):</label><br><br>
+    <input type="time" id="horaB" name="horaB"><br><br>
+    <button onclick="calcular(event)">Calcular</button>
+    <button onclick=" relatorio(event)">Relatório Final</button>
+  
+    <div id="resultado"></div>
+  <div id ="relatorio"></div>
+  </form>
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+    <script src="js/ped.js" defer></script>
+
+</body>
+</html>

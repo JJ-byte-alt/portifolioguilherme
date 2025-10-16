@@ -1,0 +1,86 @@
+.apresentar, .eu, .trabalhos, .contato {
+    background-color: white;
+    padding: 25px 30px;
+    border-radius: 8px;
+    margin-bottom: 30px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+  }
+  
+  
+  .apresentar h2, .eu h2, .trabalhos h2, .contato h2 {
+    color: #4a90e2;
+    margin-bottom: 15px;
+    font-size: 2rem;
+  }
+  
+  
+  .apresentar p, .eu p, .trabalhos p, .contato p {
+    font-size: 1.1rem;
+    color: #444;
+  }
+  
+  
+  .trabalhos img {
+    width: 180px;
+    border-radius: 6px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    margin: 10px 15px 10px 0;
+    vertical-align: middle;
+  }
+  
+  .trabalhos button {
+    background-color: #4a90e2;
+    color: white;
+    border: none;
+    padding: 10px 16px;
+    border-radius: 6px;
+    font-weight: 600;
+    cursor: pointer;
+    margin-right: 25px;
+    transition: background-color 0.3s ease;
+    vertical-align: middle;
+  }
+  
+  .trabalhos button:hover {
+    background-color: #357abd;
+  }
+  
+  
+  .trabalhos br {
+    clear: both;
+  }
+  
+  
+  .contato a {
+    display: inline-block;
+    margin: 10px 15px 0 0;
+    background-color: #4a90e2;
+    color: white;
+    padding: 12px 20px;
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: 600;
+    transition: background-color 0.3s ease;
+  }
+  
+  .contato a:hover {
+    background-color: #357abd;
+  }
+  
+  
+  @media (max-width: 700px) {
+    nav.menu {
+      flex-direction: column;
+      align-items: flex-start;
+    }
+  
+    nav.menu a {
+      margin-top: 8px;
+    }
+  
+    .trabalhos img, .trabalhos button {
+      display: block;
+      width: 100%;
+      margin: 10px 0;
+    }
+  }

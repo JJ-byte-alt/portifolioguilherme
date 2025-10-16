@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IMC </title>
+    <link rel="stylesheet" href="css/imc.css">
+    <script defer src="js/imc.js" defer></script>
+</head>
+  <body>
+    
+    <div class="container">
+      <form class="form">
+    <h1>Calculo IMC</h1>
+
+   Nome<input type="text" id="nome" placeholder="Digite seu nome"><br><br>
+    Peso<input type="number" id="peso" placeholder="Digite seu peso"><br><br>
+    Altura<input type="number" id="altura" placeholder="Digite sua altura"><br><br>
+   Sexo<input type="radio" name="sexo" value="masculino" checked>Masculino
+    <input type="radio" name="sexo" value="feminino">Feminino<br><br>
+   
+    <button onclick="calcular()" >Calcular</button><br><br>
+   
+   
+   
+   <div id="resultado"></div>
+   
+   
+<p id="resultado"></p>
+<a href="imc.html">Saiba mais sobre IMC</a>
+</form>
+   
+    <script src="js/imc.js"></script>
+</body>
+</html>
